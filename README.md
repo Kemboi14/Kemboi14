@@ -1,4 +1,4 @@
-<h1 align="center">Hi, I'm Nick 👋</h1>
+<h1 align="center">Hi, I'm Nick </h1>
 
 <p align="center">
   <b>Software engineer · Machine learning · Systems programming in Rust · Reverse engineering</b><br>

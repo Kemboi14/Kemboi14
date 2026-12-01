@@ -1,4 +1,4 @@
-<h1 align="center">Hi, I'm Nick </h1>
+<h1 align="center">Hi, I'm Nick 👋</h1>
 
 <p align="center">
   <b>Software engineer · Machine learning · Systems programming in Rust · Reverse engineering</b><br>
@@ -74,10 +74,5 @@ Offline-first Flutter apps for finance and expense tracking.
 | **Standards** | HL7 FHIR R4 |
 
 ---
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Kemboi14&show_icons=true&hide_border=true&count_private=true" height="165" alt="GitHub stats">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Kemboi14&layout=compact&hide_border=true&langs_count=8" height="165" alt="Top languages">
-</p>
 
 <p align="center"><i>I daily-drive Hyprland on Arch, and I like software that keeps working where connectivity and power don't.</i></p>

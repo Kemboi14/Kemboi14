@@ -61,6 +61,59 @@ Offline-first Flutter apps for finance and expense tracking.
 
 ---
 
+## Latest projects
+
+<!-- PROJECTS:START -->
+| Project | Description | Language | Updated |
+|---|---|---|---|
+| [**odoo-multivendor-market-place**](https://github.com/Kemboi14/odoo-multivendor-market-place) | marketplacemultivendor turns an Odoo 17 eCommerce shop into a multi-vendor marketplace. | Python | Dec 2026 |
+| [**kenya-crop-yield-app**](https://github.com/Kemboi14/kenya-crop-yield-app) | Interactive Streamlit app predicting Kenyan crop yields using historical agricultural data and machine learning. | Python | Dec 2026 |
+| [**benitar**](https://github.com/Kemboi14/benitar) | A private collection of photographs celebrating Benitar's graduation, November 2026. | — | Dec 2026 |
+| [**dotfiles**](https://github.com/Kemboi14/dotfiles) | — | Lua | Dec 2026 |
+| [**Citramac**](https://github.com/Kemboi14/Citramac) | Multi-tenant mental health and addiction treatment information system, built on FHIR R4 (4.0.1) as its data contract. | Python | Dec 2026 |
+| [**Vecna-ERP**](https://github.com/Kemboi14/Vecna-ERP) | Multi-tenant SaaS ERP platform for Kenya-first businesses. | PHP | Dec 2026 |
+| [**softlinkoptions-monitor-server-with-login**](https://github.com/Kemboi14/softlinkoptions-monitor-server-with-login) | A high-performance, full-featured server monitoring system built in Rust. | HTML | Nov 2026 |
+| [**pos-appliance**](https://github.com/Kemboi14/pos-appliance) | Offline, USB-booted UEFI point-of-sale appliance in Rust (power-loss-safe journal, ESC/POS, Secure Boot) | Rust | Nov 2026 |
+
+<details>
+<summary>All 34 projects</summary>
+
+| Project | Description | Language | Updated |
+|---|---|---|---|
+| [**kumizo**](https://github.com/Kemboi14/kumizo) | Kumizo (kumizo-kit) is a pure-Rust SDK for building your own Wayland desktop shell — status bars, docks, launchers, OSDs, popups, panels, lockscreens — as... | Rust | Nov 2026 |
+| [**Alba**](https://github.com/Kemboi14/Alba) | Alba Capital is a two-system financial services platform | Python | Oct 2026 |
+| [**FlameFeast**](https://github.com/Kemboi14/FlameFeast) | — | Python | Aug 2026 |
+| [**rust-simple-pos**](https://github.com/Kemboi14/rust-simple-pos) | — | Rust | Jun 2026 |
+| [**Ebooard2**](https://github.com/Kemboi14/Ebooard2) | Enwealth E-Board Portal is an enterprise-grade digital governance platform designed for Enwealth's multi-branch, multi-country organizational structure. | Python | May 2026 |
+| [**pharmacy-odooo-demo**](https://github.com/Kemboi14/pharmacy-odooo-demo) | A comprehensive, production-ready Pharmacy Management System built for Odoo 18 Community Edition, specifically designed for the Kenyan pharmacy market. | Python | Apr 2026 |
+| [**Eboard**](https://github.com/Kemboi14/Eboard) | Enwealth E-Board Portal is an enterprise-grade digital governance platform designed for Enwealth's multi-branch, multi-country organizational structure. | Python | Apr 2026 |
+| [**Berit-shalvah**](https://github.com/Kemboi14/Berit-shalvah) | A full-stack loan management platform for Berit Shalvah Financial Services Ltd (Kenya). | HTML | Apr 2026 |
+| [**soft-loan-app**](https://github.com/Kemboi14/soft-loan-app) | A production-grade digital lending platform engineered for the Kenyan market. | Dart | Mar 2026 |
+| [**Final-rust-mornitoring-system**](https://github.com/Kemboi14/Final-rust-mornitoring-system) | A high-performance, full-featured server monitoring system built in Rust. | Rust | Feb 2026 |
+| [**rust-server-monitoring-system**](https://github.com/Kemboi14/rust-server-monitoring-system) | A high-performance, full-featured server monitoring system built in Rust. | HTML | Feb 2026 |
+| [**softlink-server-monitor-rust**](https://github.com/Kemboi14/softlink-server-monitor-rust) | A high-performance, full-featured server monitoring system built in Rust. | Rust | Feb 2026 |
+| [**High-Frequency-Trading-Simulator-C-20**](https://github.com/Kemboi14/High-Frequency-Trading-Simulator-C-20) | A high-performance HFT trading simulator built with modern C++20, featuring a real-time web dashboard for monitoring and interaction. | Makefile | Jan 2026 |
+| [**Smart-expence-tracker-android-app**](https://github.com/Kemboi14/Smart-expence-tracker-android-app) | A comprehensive, offline-first expense tracking application built with Flutter and Dart. | Dart | Jan 2026 |
+| [**multitenant-k8s**](https://github.com/Kemboi14/multitenant-k8s) | A cloud-native multi-tenant SaaS platform demonstrating Podman containers, Kubernetes orchestration, and Terraform-based infrastructure with a secure,... | JavaScript | Jan 2026 |
+| [**cloudforge**](https://github.com/Kemboi14/cloudforge) | A cloud-native microservices platform built with Podman, Kubernetes, and Terraform. | Shell | Jan 2026 |
+| [**My-True-Shop**](https://github.com/Kemboi14/My-True-Shop) | A complete, production-ready Point of Sale system for supermarkets and retail chains, built with modern technologies and enterprise-grade architecture. | TypeScript | Jan 2026 |
+| [**chronosforge**](https://github.com/Kemboi14/chronosforge) | A distributed event-driven task scheduling system built in Rust. | Makefile | Jan 2026 |
+| [**Rust-file-organizer**](https://github.com/Kemboi14/Rust-file-organizer) | — | Makefile | Dec 2025 |
+| [**Capasitor-app**](https://github.com/Kemboi14/Capasitor-app) | A modern mobile application for PME (Project Management Enterprise) that provides attendance tracking, location-based services, and seamless integration... | JavaScript | Dec 2025 |
+| [**Waterfront-the-2**](https://github.com/Kemboi14/Waterfront-the-2) | This project is licensed under the MIT License - see the LICENSE file for details. | JavaScript | Dec 2025 |
+| [**New-android**](https://github.com/Kemboi14/New-android) | A modern mobile application for PME (Project Management Enterprise) that provides attendance tracking, location-based services, and seamless integration... | JavaScript | Nov 2025 |
+| [**PME-geolocation**](https://github.com/Kemboi14/PME-geolocation) | A modern mobile application for PME (Project Management Enterprise) that provides attendance tracking, location-based services, and seamless integration... | JavaScript | Nov 2025 |
+| [**UMSL**](https://github.com/Kemboi14/UMSL) | This project is licensed under the MIT License - see the LICENSE file for details. | JavaScript | Nov 2025 |
+| [**arbi-bot**](https://github.com/Kemboi14/arbi-bot) | A sophisticated multi-agent workflow system built on LangGraph, integrating Vision Language Models (VLMs), risk assessment, compliance checking, and... | Python | Oct 2025 |
+| [**ml.trading--bot**](https://github.com/Kemboi14/ml.trading--bot) | Autonomous Trading Agent System with Multi-Mode Orchestration | Python | Oct 2025 |
+
+</details>
+
+<sub>Updated automatically from my public repositories. 34 projects.</sub>
+<!-- PROJECTS:END -->
+
+---
+
 ## Toolbox
 
 | Area | Tools |

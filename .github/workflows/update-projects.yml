@@ -1,0 +1,39 @@
+name: Update project list
+
+on:
+  schedule:
+    - cron: "0 5 * * *" # daily, 08:00 EAT
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [".github/scripts/update_projects.py", ".github/workflows/update-projects.yml"]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-projects
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Rebuild project list
+        run: python .github/scripts/update_projects.py
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      - name: Commit if changed
+        run: |
+          if git diff --quiet README.md; then
+            echo "No changes"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -am "Update project list"
+          git push

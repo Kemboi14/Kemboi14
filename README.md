@@ -1,4 +1,4 @@
-<h1 align="center">Hi, I'm Nick 👋</h1>
+<h1 align="center">Nick</h1>
 
 <p align="center">
   <b>Software engineer · Machine learning · Systems programming in Rust · Reverse engineering</b><br>
@@ -11,26 +11,26 @@
 
 ---
 
-## 🧭 What I do
+## What I do
 
-**🤖 Machine learning & data**
+**Machine learning & data**
 Deep-learning models with **TensorFlow** and PyTorch, from data preparation and training through evaluation and deployment as apps. Classical ML and forecasting with scikit-learn. I care about honest evaluation: time-based and leakage-free splits, and comparing against simple baselines.
 
-**🔍 Reverse engineering & security**
+**Reverse engineering & security**
 Binary analysis and decompilation with **Ghidra**: understanding undocumented software, firmware and file formats, and hunting for vulnerabilities. Paired with security reviews of my own systems: access control, tenant isolation and SAST in CI.
 
-**🦀 Systems programming in Rust**
+**Systems programming in Rust**
 Offline-first appliances, Wayland desktop tooling, schedulers and monitoring agents. Software that keeps working when connectivity and power don't.
 
-**🏥 Healthcare & business platforms**
+**Healthcare & business platforms**
 Multi-tenant systems in Django, Odoo and Laravel. Healthcare interoperability with **HL7 FHIR R4**.
 
-**📱 Mobile**
+**Mobile**
 Offline-first Flutter apps for finance and expense tracking.
 
 ---
 
-## 🚀 Featured projects
+## Featured projects
 
 ### Machine learning & AI
 
@@ -61,7 +61,7 @@ Offline-first Flutter apps for finance and expense tracking.
 
 ---
 
-## 🛠️ Toolbox
+## Toolbox
 
 | Area | Tools |
 |---|---|
@@ -75,4 +75,13 @@ Offline-first Flutter apps for finance and expense tracking.
 
 ---
 
-<p align="center"><i>I daily-drive Hyprland on Arch, and I like software that keeps working where connectivity and power don't.</i></p>
+## Let's work together
+
+I'm open to collaboration on:
+
+- **Machine learning** projects, from data and model development to production deployment
+- **Reverse engineering and security** work, including binary analysis, audits and hardening
+- **Rust systems** and offline-first or embedded software
+- **Healthcare, fintech and business platforms** for African markets
+
+If you're building something in these areas, or want a second pair of eyes on a system, reach out through GitHub: open an issue or discussion on any of my repositories, or follow me to keep up with new work.

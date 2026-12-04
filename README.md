@@ -66,21 +66,21 @@ Offline-first Flutter apps for finance and expense tracking.
 <!-- PROJECTS:START -->
 | Project | Description | Language | Updated |
 |---|---|---|---|
+| [**dotfiles**](https://github.com/Kemboi14/dotfiles) | — | Shell | Dec 2026 |
 | [**Citramac**](https://github.com/Kemboi14/Citramac) | Multi-tenant mental health and addiction treatment information system, built on FHIR R4 (4.0.1) as its data contract. | Python | Dec 2026 |
-| [**dotfiles**](https://github.com/Kemboi14/dotfiles) | — | Lua | Dec 2026 |
-| [**benitah**](https://github.com/Kemboi14/benitah) | A collection of photographs celebrating Benitah's graduation, November 2026. | HTML | Dec 2026 |
-| [**skin-cancer-**](https://github.com/Kemboi14/skin-cancer-) | A small, CPU-friendly, honest transfer-learning pipeline for classifying dermoscopic images into the 7 diagnostic categories of the HAM10000 dataset | Python | Dec 2026 |
+| [**pos-appliance**](https://github.com/Kemboi14/pos-appliance) | Offline, USB-booted UEFI point-of-sale appliance in Rust (power-loss-safe journal, ESC/POS, Secure Boot) | Rust | Dec 2026 |
 | [**odoo-multivendor-market-place**](https://github.com/Kemboi14/odoo-multivendor-market-place) | marketplacemultivendor turns an Odoo 17 eCommerce shop into a multi-vendor marketplace. | Python | Dec 2026 |
+| [**skin-cancer-**](https://github.com/Kemboi14/skin-cancer-) | A small, CPU-friendly, honest transfer-learning pipeline for classifying dermoscopic images into the 7 diagnostic categories of the HAM10000 dataset | Python | Dec 2026 |
 | [**kenya-crop-yield-app**](https://github.com/Kemboi14/kenya-crop-yield-app) | Interactive Streamlit app predicting Kenyan crop yields using historical agricultural data and machine learning. | Python | Dec 2026 |
 | [**Vecna-ERP**](https://github.com/Kemboi14/Vecna-ERP) | Multi-tenant SaaS ERP platform for Kenya-first businesses. | PHP | Dec 2026 |
-| [**softlinkoptions-monitor-server-with-login**](https://github.com/Kemboi14/softlinkoptions-monitor-server-with-login) | A high-performance, full-featured server monitoring system built in Rust. | HTML | Nov 2026 |
+| [**benitah**](https://github.com/Kemboi14/benitah) | A collection of photographs celebrating Benitah's graduation, November 2026. | HTML | Dec 2026 |
 
 <details>
 <summary>All 35 projects</summary>
 
 | Project | Description | Language | Updated |
 |---|---|---|---|
-| [**pos-appliance**](https://github.com/Kemboi14/pos-appliance) | Offline, USB-booted UEFI point-of-sale appliance in Rust (power-loss-safe journal, ESC/POS, Secure Boot) | Rust | Nov 2026 |
+| [**softlinkoptions-monitor-server-with-login**](https://github.com/Kemboi14/softlinkoptions-monitor-server-with-login) | A high-performance, full-featured server monitoring system built in Rust. | HTML | Nov 2026 |
 | [**kumizo**](https://github.com/Kemboi14/kumizo) | Kumizo (kumizo-kit) is a pure-Rust SDK for building your own Wayland desktop shell — status bars, docks, launchers, OSDs, popups, panels, lockscreens — as... | Rust | Nov 2026 |
 | [**Alba**](https://github.com/Kemboi14/Alba) | Alba Capital is a two-system financial services platform | Python | Oct 2026 |
 | [**FlameFeast**](https://github.com/Kemboi14/FlameFeast) | — | Python | Aug 2026 |

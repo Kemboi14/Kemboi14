@@ -66,8 +66,8 @@ Offline-first Flutter apps for finance and expense tracking.
 <!-- PROJECTS:START -->
 | Project | Description | Language | Updated |
 |---|---|---|---|
-| [**Citramac**](https://github.com/Kemboi14/Citramac) | Multi-tenant mental health and addiction treatment information system, built on FHIR R4 (4.0.1) as its data contract. | Python | Dec 2026 |
 | [**dotfiles**](https://github.com/Kemboi14/dotfiles) | — | Shell | Dec 2026 |
+| [**Citramac**](https://github.com/Kemboi14/Citramac) | Multi-tenant mental health and addiction treatment information system, built on FHIR R4 (4.0.1) as its data contract. | Python | Dec 2026 |
 | [**skin-cancer-**](https://github.com/Kemboi14/skin-cancer-) | A small, CPU-friendly, honest transfer-learning pipeline for classifying dermoscopic images into the 7 diagnostic categories of the HAM10000 dataset | Python | Dec 2026 |
 | [**pos-appliance**](https://github.com/Kemboi14/pos-appliance) | Offline, USB-booted UEFI point-of-sale appliance in Rust (power-loss-safe journal, ESC/POS, Secure Boot) | Rust | Dec 2026 |
 | [**odoo-multivendor-market-place**](https://github.com/Kemboi14/odoo-multivendor-market-place) | marketplacemultivendor turns an Odoo 17 eCommerce shop into a multi-vendor marketplace. | Python | Dec 2026 |
